@@ -1,4 +1,4 @@
-## Hi there 👋
+### about me
 
 <!--
 **onyangofestus35-bit/onyangofestus35-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
